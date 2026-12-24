@@ -20,10 +20,18 @@ Watch a city assemble itself from an empty grid into a living isometric world.
   <img src="assets/demo.gif" width="100%" alt="Self-Assembling World Animation">
 </p>
 
-### Final City Preview
+## Screenshots
+
+### Day Mode
 
 <p align="center">
-  <img src="assets/city-preview.png" width="100%" alt="Generated Isometric City">
+  <img src="assets/day-preview.png" width="100%" alt="Self-Assembling World - Day Mode">
+</p>
+
+### Night Mode
+
+<p align="center">
+  <img src="assets/night-preview.png" width="100%" alt="Self-Assembling World - Night Mode">
 </p>
 
 

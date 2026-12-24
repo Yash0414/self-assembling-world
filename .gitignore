@@ -2,7 +2,7 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
-recording/output/
+output/
 *.mp4
 *.wav
 .DS_Store

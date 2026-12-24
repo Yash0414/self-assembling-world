@@ -11,6 +11,12 @@ Watch a city assemble itself from an empty grid into a living isometric world.
 
 ---
 
+## Demo
+
+<p align="center">
+  <img src="assets/demo.gif" width="100%" alt="Self-Assembling World Demo">
+</p>
+
 ## About the Project
 
 Self-Assembling World is a procedural city simulation that generates an animated isometric environment using Python.
@@ -153,9 +159,10 @@ Contributions, suggestions and bug reports are welcome.
 
 If you find a bug, please open an issue with steps to reproduce it.
 
+
 ## Creator
 
-**Created by Yash Ghormade**
+**Yash Ghormade**
 
 Building projects at the intersection of robotics, programming and creative technology.
 

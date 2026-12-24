@@ -11,11 +11,21 @@ Watch a city assemble itself from an empty grid into a living isometric world.
 
 ---
 
+
 ## Demo
 
+### Watch the city come alive
+
 <p align="center">
-  <img src="assets/demo.gif" width="100%" alt="Self-Assembling World Demo">
+  <img src="assets/demo.gif" width="100%" alt="Self-Assembling World Animation">
 </p>
+
+### Final City Preview
+
+<p align="center">
+  <img src="assets/city-preview.png" width="100%" alt="Generated Isometric City">
+</p>
+
 
 ## About the Project
 
